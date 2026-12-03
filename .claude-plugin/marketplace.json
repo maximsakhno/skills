@@ -21,6 +21,11 @@
       "description": "Правила чистого Python-кода в дополнение к clean-code: идиомы, типы, тесты, asyncio и архитектура приложения под версии Python и pytest в проекте — по 9 книгам и официальной документации"
     },
     {
+      "name": "clean-code-typescript",
+      "source": "./plugins/clean-code-typescript",
+      "description": "Правила строго типизированного TypeScript в дополнение к clean-code: типы без any и приведений, дженерики, ошибки, асинхронность, tsconfig под TS 6–7, код на Node и тесты — по 3 книгам, release notes TypeScript и сводам практик Node.js"
+    },
+    {
       "name": "skillstrap",
       "source": "./plugins/skillstrap",
       "description": "Собирает плагин со скиллом по теме из лучших книг: подбирает книги, конспектирует их субагентами и сводит конспекты в правила"
