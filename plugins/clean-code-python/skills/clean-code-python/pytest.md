@@ -76,7 +76,8 @@ def make_customer(repo: Repository) -> Iterator[Callable[[str], Customer]]:
     created: MutableSequence[Customer] = []
 
     def make(name: str) -> Customer:
-        customer = repo.add(Customer(name=name))
+        customer = Customer(name=name)
+        repo.add(customer)
         created.append(customer)
         return customer
 
@@ -151,7 +152,7 @@ def test_allocate_raises_out_of_stock_for_sku() -> None:
     batch = make_batch(sku=Sku("SMALL-FORK"), qty=10)
     line = make_line(sku=Sku("SMALL-FORK"), qty=20)
 
-    with pytest.raises(OutOfStock, match=re.escape("SMALL-FORK (qty 20)")):
+    with pytest.raises(OutOfStockError, match=re.escape("SMALL-FORK (qty 20)")):
         allocate(line, [batch])
 ```
 
