@@ -69,6 +69,8 @@ def main() -> int:
     if not books:
         raise SystemExit(f"В {books_dir} нет книг")
     output_dir.mkdir(parents=True, exist_ok=True)
+    # Строка `*` скрывает от git и папку, и сам .gitignore: текст книг не попадёт в репозиторий.
+    (args.plugin_dir / ".build" / ".gitignore").write_text("*\n", encoding="utf-8")
     command = markitdown_command()
     reports = [convert(command, book, output_dir / f"{book.stem}.md") for book in books]
     print("\n".join(reports))
