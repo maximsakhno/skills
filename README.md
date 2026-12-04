@@ -33,6 +33,7 @@
 | [clean-code](plugins/clean-code) | Писать и рефакторить код, который понятен с первого прочтения: точные имена, одна ответственность, абстракции по размеру задачи | 8 книг о коде |
 | [clean-code-python](plugins/clean-code-python) | Писать идиоматичный Python со строгими типами, тесты и asyncio под версии Python и pytest из проекта | 9 книг и официальная документация |
 | [clean-code-typescript](plugins/clean-code-typescript) | Писать TypeScript со строгими типами без `any` и приведений, с валидацией внешних данных, тестами и кодом сервисов на Node под версии TypeScript и Node из проекта | 3 книги, release notes TypeScript и своды практик Node.js |
+| [clean-code-react](plugins/clean-code-react) | Писать React 19 на TypeScript без лишних эффектов и копий состояния: компоненты, хуки, серверные данные, формы, тесты и доступность | 5 книг и документация React и библиотек стека |
 
 ## Свой скилл по книгам: skillstrap
 
