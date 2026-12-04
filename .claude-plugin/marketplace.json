@@ -26,6 +26,11 @@
       "description": "Правила строго типизированного TypeScript в дополнение к clean-code: типы без any и приведений, дженерики, ошибки, асинхронность, tsconfig под TS 6–7, код на Node и тесты — по 3 книгам, release notes TypeScript и сводам практик Node.js"
     },
     {
+      "name": "clean-code-react",
+      "source": "./plugins/clean-code-react",
+      "description": "Правила React 19 с TypeScript в дополнение к clean-code и clean-code-typescript: компоненты, состояние, эффекты, хуки, React Compiler, архитектура, серверные данные, формы, стили, тесты и доступность — по 5 книгам и документации React и библиотек"
+    },
+    {
       "name": "skillstrap",
       "source": "./plugins/skillstrap",
       "description": "Собирает плагин со скиллом по теме из лучших книг: подбирает книги, конспектирует их субагентами и сводит конспекты в правила"
