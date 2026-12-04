@@ -81,7 +81,6 @@ def main() -> int:
             repository=args.repository,
         ),
     )
-    write_new(root / ".gitignore", render("gitignore", values))
     write_new(root / "LICENSE", render("LICENSE", values))
     (root / "skills" / args.name).mkdir(parents=True, exist_ok=True)
     return 0

@@ -36,7 +36,7 @@
 k8s-manifests/
 ├── .claude-plugin/plugin.json
 ├── skills/k8s-manifests/SKILL.md    свод правил
-├── README.md, LICENSE, .gitignore
+├── README.md, LICENSE
 ├── books/  .build/  notes/          книги, их текст и конспекты, не в git
 ```
 
@@ -44,7 +44,7 @@ k8s-manifests/
 
 ## Ограничения
 
-- **Книги добываете вы.** Агент не скачивает книги, только подбирает их. Книги и конспекты с цитатами остаются в `.gitignore`.
+- **Книги добываете вы.** Агент не скачивает книги, только подбирает их. Книги и конспекты с цитатами в git не попадают: в каждой их папке лежит `.gitignore` со строкой `*`.
 - **Сканы не читаются.** PDF без текстового слоя нужно сначала распознать. FB2, MOBI, AZW3 и DjVu markitdown не поддерживает: их нужно сконвертировать в EPUB, например через Calibre.
 - **Сборка дорогая.** Каждый субагент читает книгу целиком: книга на 300 страниц — это 100–200 тысяч токенов только на чтение.
 
@@ -54,7 +54,7 @@ k8s-manifests/
 - `skills/skillstrap/summary-prompt.md` — промпт субагента, который конспектирует книгу;
 - `skills/skillstrap/scripts/convert_books.py` — конвертация книг в Markdown;
 - `skills/skillstrap/scripts/scaffold.py` — создание файлов плагина по шаблону;
-- `skills/skillstrap/template/` — шаблоны `.gitignore` и лицензии.
+- `skills/skillstrap/template/` — шаблон лицензии.
 
 Проверить плагин и запустить его без маркетплейса:
 
