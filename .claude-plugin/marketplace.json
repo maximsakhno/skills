@@ -28,7 +28,12 @@
     {
       "name": "clean-code-react",
       "source": "./plugins/clean-code-react",
-      "description": "Правила React 19 с TypeScript в дополнение к clean-code и clean-code-typescript: компоненты, состояние, эффекты, хуки, React Compiler, архитектура, серверные данные, формы, стили, тесты и доступность — по 5 книгам и документации React и библиотек"
+      "description": "Правила React 19 с TypeScript в дополнение к clean-code, clean-code-typescript и clean-code-html-css: компоненты, состояние, эффекты, хуки, React Compiler, архитектура, серверные данные, формы, стили, тесты и доступность — по 5 книгам и документации React и библиотек"
+    },
+    {
+      "name": "clean-code-html-css",
+      "source": "./plugins/clean-code-html-css",
+      "description": "Правила качественной вёрстки на HTML и CSS: семантика, доступность по WCAG 2.2 AA, каскад и архитектура стилей, раскладка и адаптивность, формы, типографика и производительность — по 5 книгам, курсам web.dev, GOV.UK Design System, WCAG 2.2 и WAI-ARIA APG"
     },
     {
       "name": "skillstrap",

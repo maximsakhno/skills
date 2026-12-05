@@ -4,7 +4,7 @@
 
 # clean-code-react
 
-Плагин для Claude Code: агент пишет, правит и ревьюит React-код так, чтобы приложение получалось качественным. Экран показывает актуальные данные и не тормозит, интерфейсом можно пользоваться с клавиатуры и скринридера, а код легко менять. В таком коде нет лишних эффектов и копий состояния, серверные данные живут в кэше TanStack Query, компоненты понятны, а тесты проверяют то, что видит пользователь. Правила рассчитаны на SPA на Vite без SSR: React 19 с TypeScript и React Compiler, TanStack Query поверх WebSocket с JSON-RPC, shadcn/ui с Tailwind CSS 4, react-jsonschema-form и React Flow. Это дополнение к плагинам clean-code и clean-code-typescript: общие правила кода и типов берутся оттуда, здесь — их React-форма.
+Плагин для Claude Code: агент пишет, правит и ревьюит React-код так, чтобы приложение получалось качественным. Экран показывает актуальные данные и не тормозит, интерфейсом можно пользоваться с клавиатуры и скринридера, а код легко менять. В таком коде нет лишних эффектов и копий состояния, серверные данные живут в кэше TanStack Query, компоненты понятны, а тесты проверяют то, что видит пользователь. Правила рассчитаны на SPA на Vite без SSR: React 19 с TypeScript и React Compiler, TanStack Query поверх WebSocket с JSON-RPC, shadcn/ui с Tailwind CSS 4, react-jsonschema-form и React Flow. Это дополнение к плагинам clean-code, clean-code-typescript и clean-code-html-css: общие правила кода, типов, разметки, CSS и доступности берутся оттуда, здесь — их React-форма.
 
 ## Пример
 
@@ -16,12 +16,13 @@
 
 ## Установка
 
-Подключить маркетплейс и установить плагин вместе с clean-code и clean-code-typescript — правила рассчитаны на работу втроём:
+Подключить маркетплейс и установить плагин вместе с clean-code, clean-code-typescript и clean-code-html-css — правила рассчитаны на работу вчетвером:
 
 ```
 /plugin marketplace add maximsakhno/skills
 /plugin install clean-code@maximsakhno
 /plugin install clean-code-typescript@maximsakhno
+/plugin install clean-code-html-css@maximsakhno
 /plugin install clean-code-react@maximsakhno
 ```
 
@@ -35,7 +36,7 @@
 - `architecture.md` — структура проекта по фичам, границы модулей и направление импортов, слой API, бизнес-логика вне компонентов, ошибки и права на уровне приложения.
 - `data.md` — TanStack Query поверх WebSocket JSON-RPC: ключи, запросы, мутации, push-обновления кэша, оптимистичные обновления, загрузка и ошибки.
 - `testing.md` — тесты компонентов и хуков на Vitest, React Testing Library и user-event.
-- `accessibility.md` — семантика, фокус, клавиатура, формы, таблицы, диалоги и live-регионы.
+- `accessibility.md` — доступность в React, shadcn, Tailwind, React Hook Form и rjsf: фокус при смене маршрута, имена в JSX, примитивы shadcn, поля форм, таблицы и live-регионы. Общие правила — в clean-code-html-css.
 - `styling.md` — shadcn/ui как свой код, темы, Tailwind CSS 4.
 - `rjsf.md` — формы по JSON Schema и выбор между ними и рукописными формами на React Hook Form + Zod.
 - `react-flow.md` — графы на React Flow 13.
@@ -51,7 +52,7 @@
 
 ## Как изменить правила
 
-Править файлы в `skills/clean-code-react/`. Правило записывается пунктом: действие глаголом в неопределённой форме, причина в 1–3 предложениях, пример «плохо → хорошо». Если правило расходится с clean-code или clean-code-typescript, закончить его пометкой «Переопределяет правило …» с заголовком исходного правила. Если добавляете файл, укажите в таблице «Какие файлы читать» в `SKILL.md`, когда его открывать. После правки проверить плагин:
+Править файлы в `skills/clean-code-react/`. Правило записывается пунктом: действие глаголом в неопределённой форме, причина в 1–3 предложениях, пример «плохо → хорошо». Если правило расходится с clean-code, clean-code-typescript или clean-code-html-css, закончить его пометкой «Переопределяет правило …» с заголовком исходного правила. Если добавляете файл, укажите в таблице «Какие файлы читать» в `SKILL.md`, когда его открывать. После правки проверить плагин:
 
 ```
 claude plugin validate /path/to/clean-code-react
