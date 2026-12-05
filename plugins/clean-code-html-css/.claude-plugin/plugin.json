@@ -1,0 +1,11 @@
+{
+  "name": "clean-code-html-css",
+  "version": "0.1.0",
+  "description": "Правила качественной вёрстки на HTML и CSS: семантика, доступность по WCAG 2.2 AA, устойчивая раскладка, современный CSS, формы, визуальная аккуратность и производительность",
+  "icon": "./assets/logo.png",
+  "author": {
+    "name": "Maxim Sakhno"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/maximsakhno/skills"
+}
