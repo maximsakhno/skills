@@ -1,0 +1,11 @@
+{
+  "name": "clean-review",
+  "version": "0.1.0",
+  "description": "Правила ревью кода: порядок проверки, что искать в диффе, что блокирует изменение, как отбирать и писать замечания, когда одобрять и как проверять безопасность",
+  "icon": "./assets/logo.png",
+  "author": {
+    "name": "Maxim Sakhno"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/maximsakhno/skills"
+}

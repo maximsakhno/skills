@@ -35,6 +35,7 @@
 | [clean-code-typescript](plugins/clean-code-typescript) | Писать TypeScript со строгими типами без `any` и приведений, с валидацией внешних данных, тестами и кодом сервисов на Node под версии TypeScript и Node из проекта | 3 книги, release notes TypeScript и своды практик Node.js |
 | [clean-code-react](plugins/clean-code-react) | Писать React 19 на TypeScript без лишних эффектов и копий состояния: компоненты, хуки, серверные данные, формы, тесты и доступность | 5 книг и документация React и библиотек стека |
 | [clean-code-html-css](plugins/clean-code-html-css) | Верстать на HTML и CSS семантично и доступно по WCAG 2.2 AA: устойчивая раскладка на современном CSS, формы, типографика по шкалам и быстрая загрузка | 5 книг, 7 курсов web.dev, GOV.UK Design System, WCAG 2.2 и WAI-ARIA APG |
+| [clean-review](plugins/clean-review) | Ревьюить дифф, MR или PR: сначала суть и риски, потом детали, только доказанные замечания с исправлением и явной меткой, что блокирует | 5 книг и руководств о ревью, включая гайды Google и OWASP |
 
 ## Свой скилл по книгам: skillstrap
 
