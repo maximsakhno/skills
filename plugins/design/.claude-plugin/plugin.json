@@ -1,0 +1,11 @@
+{
+  "name": "design",
+  "version": "0.1.0",
+  "description": "Правила визуального дизайна для любого носителя: группировка и пустое пространство, иерархия и контраст, сетка и выравнивание, типографика, цвет, изображения, подача информации и ревью дизайна по скриншоту",
+  "icon": "./assets/logo.png",
+  "author": {
+    "name": "Maxim Sakhno"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/maximsakhno/skills"
+}
