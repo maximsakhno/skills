@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Конвертирует книги из books/ в Markdown, чтобы субагенты читали их частями."""
+"""Конвертирует книги, курсы и документацию из books/ в Markdown, чтобы субагенты читали их частями."""
 
 from argparse import ArgumentParser
 from collections.abc import MutableSequence, Sequence
@@ -61,13 +61,13 @@ def convert(command: Sequence[str], book: Path, target: Path) -> str:
 
 def main() -> int:
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("plugin_dir", type=Path, help="папка плагина с подпапкой books/")
+    parser.add_argument("plugin_dir", type=Path, help="папка плагина с подпапкой books/ с файлами источников")
     args = parser.parse_args()
     books_dir: Path = args.plugin_dir / "books"
     output_dir: Path = args.plugin_dir / ".build" / "md"
     books = sorted(path for path in books_dir.iterdir() if path.is_file() and not path.name.startswith("."))
     if not books:
-        raise SystemExit(f"В {books_dir} нет книг")
+        raise SystemExit(f"В {books_dir} нет файлов источников")
     output_dir.mkdir(parents=True, exist_ok=True)
     # Строка `*` скрывает от git и папку, и сам .gitignore: текст книг не попадёт в репозиторий.
     (args.plugin_dir / ".build" / ".gitignore").write_text("*\n", encoding="utf-8")
