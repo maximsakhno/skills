@@ -1,0 +1,11 @@
+{
+  "name": "design-web",
+  "version": "0.1.0",
+  "description": "Правила дизайна веб-сайтов и интерфейсов веб-приложений в дополнение к design: поведение пользователя, каркас страницы и первый экран, навигация и поиск, адаптивность и касание, компоненты и формы, тексты интерфейса, лендинги и визуальная система UI",
+  "icon": "./assets/logo.png",
+  "author": {
+    "name": "Maxim Sakhno"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/maximsakhno/skills"
+}
